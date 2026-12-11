@@ -1,18 +1,18 @@
 {
   "series": "",
   "channel": "stable",
-  "versionCode": 10005,
-  "versionName": "1.0.5",
-  "displayName": "Weechy 1.0.5",
-  "tag": "v1.0.5",
-  "releaseTag": "v1.0.5",
-  "apkUrl": "https://github.com/itsmectrl/weechy-releases/releases/download/v1.0.5/i.m-weechy-click-here-to-download-1.0.5.apk",
-  "pageUrl": "https://github.com/itsmectrl/weechy-releases/releases/tag/v1.0.5",
-  "sha256": "f4243629d4aaec52c0d9a41bf282df49a98cb9af5d1e4c59f94eaba8a6541393",
+  "versionCode": 10006,
+  "versionName": "1.0.6",
+  "displayName": "Weechy 1.0.6",
+  "tag": "v1.0.6",
+  "releaseTag": "v1.0.6",
+  "apkUrl": "https://github.com/itsmectrl/weechy-releases/releases/download/v1.0.6/i.m-weechy-click-here-to-download-1.0.6.apk",
+  "pageUrl": "https://github.com/itsmectrl/weechy-releases/releases/tag/v1.0.6",
+  "sha256": "2ef15f9cd74744dbf0faca66f0c81bcefa96092bc972b5eb5ba97023873dcd21",
   "certSha256": "D4:B1:7C:0B:E7:D7:15:D6:00:4B:EB:CA:09:11:6B:28:F1:97:9B:A4:F1:DA:B8:EE:2A:B2:06:B8:5D:74:94:DB",
   "isMandatory": true,
   "mandatory": true,
-  "notes": "Weechy Official Release:\n- Multi-source local metadata extraction with calibrated official Spotify Web API catalog matching & high-res artwork verification.\n- Signature-validated Room cache (v5) with single-flight deduplication and non-destructive local tag preservation.\n- High-fidelity local music playback engine with 400% volume amplification and peak limiter.\n- Fluid gesture navigation, dynamic artwork palette theming, and zero-loss JSON backup/restore.",
+  "notes": "Weechy 1.0.6 — Keyless official album artwork engine powered by Deezer (primary), Apple iTunes Search (backup), and MusicBrainz / Cover Art Archive (fallback); album-level cover deduplication, atomic image verification & placeholder guard; zero secrets shipped in APK.",
   "channels": {
     "experimental": {
       "series": "New Version",
@@ -33,18 +33,18 @@
     "stable": {
       "series": "",
       "channel": "stable",
-      "versionCode": 10005,
-      "versionName": "1.0.5",
-      "displayName": "Weechy 1.0.5",
-      "tag": "v1.0.5",
-      "releaseTag": "v1.0.5",
-      "apkUrl": "https://github.com/itsmectrl/weechy-releases/releases/download/v1.0.5/i.m-weechy-click-here-to-download-1.0.5.apk",
-      "pageUrl": "https://github.com/itsmectrl/weechy-releases/releases/tag/v1.0.5",
-      "sha256": "f4243629d4aaec52c0d9a41bf282df49a98cb9af5d1e4c59f94eaba8a6541393",
+      "versionCode": 10006,
+      "versionName": "1.0.6",
+      "displayName": "Weechy 1.0.6",
+      "tag": "v1.0.6",
+      "releaseTag": "v1.0.6",
+      "apkUrl": "https://github.com/itsmectrl/weechy-releases/releases/download/v1.0.6/i.m-weechy-click-here-to-download-1.0.6.apk",
+      "pageUrl": "https://github.com/itsmectrl/weechy-releases/releases/tag/v1.0.6",
+      "sha256": "2ef15f9cd74744dbf0faca66f0c81bcefa96092bc972b5eb5ba97023873dcd21",
       "certSha256": "D4:B1:7C:0B:E7:D7:15:D6:00:4B:EB:CA:09:11:6B:28:F1:97:9B:A4:F1:DA:B8:EE:2A:B2:06:B8:5D:74:94:DB",
       "isMandatory": true,
       "mandatory": true,
-      "notes": "Weechy Official Release:\n- Multi-source local metadata extraction with calibrated official Spotify Web API catalog matching & high-res artwork verification.\n- Signature-validated Room cache (v5) with single-flight deduplication and non-destructive local tag preservation.\n- High-fidelity local music playback engine with 400% volume amplification and peak limiter.\n- Fluid gesture navigation, dynamic artwork palette theming, and zero-loss JSON backup/restore."
+      "notes": "Weechy 1.0.6 — Keyless official album artwork engine powered by Deezer (primary), Apple iTunes Search (backup), and MusicBrainz / Cover Art Archive (fallback); album-level cover deduplication, atomic image verification & placeholder guard; zero secrets shipped in APK."
     }
   }
 }
